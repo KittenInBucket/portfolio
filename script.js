@@ -340,3 +340,12 @@ stage.addEventListener('keydown', e => {
 new MutationObserver(resetZoom).observe(viewerImg, { attributes: true, attributeFilter: ['src'] });
 viewer.addEventListener('close', resetZoom);
 addEventListener('resize', resetZoom);
+
+/* ---------- Шапка: прячется вниз, возвращается вверх ---------- */
+let lastY = window.scrollY;
+addEventListener('scroll', () => {
+  const y = Math.max(window.scrollY, 0);
+  if (Math.abs(y - lastY) < 6) return;
+  header.classList.toggle('is-hidden', y > lastY && y > header.offsetHeight);
+  lastY = y;
+}, { passive: true });

@@ -759,3 +759,11 @@ select:focus-visible {
 .viewer__stage { cursor: zoom-in; }
 .viewer__stage.is-zoomed { overflow: auto; margin-inline: auto; cursor: zoom-out; overscroll-behavior: contain; touch-action: pan-x pan-y; }
 .viewer__stage.is-zoomed .viewer__img { max-width: none; max-height: none; margin: 0; }
+
+/* ---------- Шапка во всю ширину, прячется при прокрутке вниз ---------- */
+.site-header { transition: transform .25s ease; }
+.site-header.is-hidden { transform: translateY(-100%); }
+.site-header:focus-within:has(:focus-visible) { transform: none; }
+.site-header > .shell { width: 100%; }
+.site-header .menu-table { margin: 0; border-width: 0 0 1px; }
+.site-header .menu-name { padding-left: var(--gutter); }

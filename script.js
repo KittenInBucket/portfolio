@@ -299,3 +299,44 @@ function initCarousel(root) {
 }
 
 for (const root of document.querySelectorAll('[data-carousel]')) initCarousel(root);
+
+/* ---------- Мобильное меню и раскрывающиеся блоки ---------- */
+const menu = document.querySelector('#menu');
+document.querySelector('.menu-open').addEventListener('click', () => menu.showModal());
+for (const link of menu.querySelectorAll('a')) link.addEventListener('click', () => menu.close());
+matchMedia('(min-width: 641px)').addEventListener('change', e => { if (e.matches && menu.open) menu.close(); });
+
+/* ---------- Увеличение по тапу в окне просмотра ---------- */
+const stage = viewer.querySelector('.viewer__stage');
+
+function resetZoom() {
+  stage.classList.remove('is-zoomed');
+  stage.setAttribute('aria-pressed', 'false');
+  stage.style.width = stage.style.height = viewerImg.style.width = '';
+  stage.scrollTo(0, 0);
+}
+
+function toggleZoom(x, y) {
+  if (stage.classList.contains('is-zoomed')) return resetZoom();
+  const box = viewerImg.getBoundingClientRect();
+  if (!box.width) return;
+  // точка тапа в долях картинки
+  const rx = x === undefined ? .5 : (x - box.left) / box.width;
+  const ry = y === undefined ? .5 : (y - box.top) / box.height;
+  const width = Math.max(box.width * 1.6, Math.min(box.width * 3, viewerImg.naturalWidth));
+  stage.style.width = stage.parentElement.clientWidth - 40 + 'px';
+  stage.style.height = box.height + 'px';
+  viewerImg.style.width = width + 'px';
+  stage.classList.add('is-zoomed');
+  stage.setAttribute('aria-pressed', 'true');
+  stage.scrollLeft = rx * width - stage.clientWidth / 2;
+  stage.scrollTop = ry * viewerImg.offsetHeight - stage.clientHeight / 2;
+}
+
+stage.addEventListener('click', e => toggleZoom(e.detail ? e.clientX : undefined, e.detail ? e.clientY : undefined));
+stage.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleZoom(); }
+});
+new MutationObserver(resetZoom).observe(viewerImg, { attributes: true, attributeFilter: ['src'] });
+viewer.addEventListener('close', resetZoom);
+addEventListener('resize', resetZoom);

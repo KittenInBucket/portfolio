@@ -726,3 +726,36 @@ select:focus-visible {
     max-height: calc(100dvh - 228px);
   }
 }
+
+/* ========== Меню-таблица ========== */
+.menu-table { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; margin-block: 12px; border: 1px solid var(--rule); }
+.menu-table > * { display: flex; align-items: center; min-height: 56px; padding: 0 20px; border: 0; border-left: 1px solid var(--rule); font-size: 14px; font-weight: 700; }
+.menu-table .menu-name { border: 0; font-size: 18px; }
+.menu-table sup { margin-left: 6px; color: var(--accent); }
+.menu-table .menu-cta { justify-content: center; background: var(--accent); color: var(--ink); }
+.menu-table .menu-open { display: none; }
+@media (hover: hover) { .menu-name:hover, .menu-cell:hover { color: var(--accent); } }
+.menu { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 20px var(--gutter); border: 0; background: var(--canvas); color: var(--paper); }
+.menu form { display: flex; justify-content: flex-end; }
+.menu-close { min-height: 48px; padding: 0 18px; border: 0; background: var(--accent); color: var(--ink); font-weight: 700; }
+.menu nav { display: grid; margin-top: 40px; }
+.menu nav a { padding-block: 18px; border-bottom: 1px solid var(--rule); font-size: 11vw; font-weight: 700; letter-spacing: -.05em; }
+
+/* ========== Короткие заголовки ========== */
+.section-head { min-height: 0; }
+.section-heading { grid-column: 1 / -1; }
+.project-title h3 { display: flex; gap: 14px; margin: 0; }
+.project-title .num { flex: none; }
+@media (max-width: 640px) {
+  .menu-table { grid-template-columns: 1fr 96px; margin-block: 10px; }
+  .menu-table > * { min-height: 48px; padding: 0 14px; }
+  .menu-table .menu-cell, .menu-table .menu-cta { display: none; }
+  .menu-table .menu-open { display: flex; justify-content: center; background: var(--accent); color: var(--ink); }
+  .project-title h3 { margin: 0; gap: 10px; }
+}
+
+
+/* ---------- Увеличение в окне просмотра ---------- */
+.viewer__stage { cursor: zoom-in; }
+.viewer__stage.is-zoomed { overflow: auto; margin-inline: auto; cursor: zoom-out; overscroll-behavior: contain; touch-action: pan-x pan-y; }
+.viewer__stage.is-zoomed .viewer__img { max-width: none; max-height: none; margin: 0; }

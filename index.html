@@ -14,19 +14,20 @@
 <body id="top">
   <a class="skip-link" href="#content">Перейти к содержанию</a>
   <header class="site-header">
-    <div class="site-header-inner shell grid">
-      <a class="brand" href="#top">
-        <span>ПОРТФОЛИО</span>
-        <span class="brand-note">ДИЗАЙН &amp; DIGITAL</span>
-      </a>
-      <p class="specialization">UX/UI — WEB — GRAPHIC</p>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <a href="#projects">ПРОЕКТЫ</a>
-        <a href="#about">ОБО МНЕ</a>
-        <a href="#contacts">КОНТАКТЫ</a>
+    <div class="shell">
+      <nav class="menu-table" aria-label="Основная навигация">
+        <a class="menu-name" href="#top">ВИДУТИНА Я.</a>
+        <a class="menu-cell" href="#projects">ПРОЕКТЫ <sup>7</sup></a>
+        <a class="menu-cell" href="#about">ОБО МНЕ</a>
+        <a class="menu-cta" href="https://t.me/vidutinaro">НАПИСАТЬ ↗</a>
+        <button class="menu-open" type="button" aria-haspopup="dialog">МЕНЮ</button>
       </nav>
     </div>
   </header>
+  <dialog class="menu" id="menu" aria-label="Меню">
+    <form method="dialog"><button class="menu-close">ЗАКРЫТЬ ✕</button></form>
+    <nav><a href="#projects">ПРОЕКТЫ</a><a href="#about">ОБО МНЕ</a><a href="#contacts">КОНТАКТЫ</a></nav>
+  </dialog>
 
   <main id="content" tabindex="-1">
     <div class="page-body">
@@ -44,19 +45,11 @@
         </section>
 
         <section class="portfolio-section" id="projects" aria-labelledby="web-title">
-          <header class="section-head grid">
-          <p class="section-index">01` ПРОЕКТЫ</p>
-          <div class="section-heading">
-            <h2 id="web-title">WEB &amp; UX/UI</h2>
-            <p class="section-intro">Сайты и интерфейсы: задачи, решения и визуальные системы.</p>
-          </div>
-        </header>
+          <header class="section-head grid"><div class="section-heading"><h2 id="web-title">WEB &amp; UX/UI</h2></div></header>
           <div class="project-list">
             <article class="project project--web grid" id="ascw" aria-labelledby="ascw-title">
           <header class="project-title">
-            <p class="eyebrow">ВЕБ ДИЗАЙН — 01</p>
-            <h3 id="ascw-title">ASCW — ARCHITECTURAL STUDIO</h3>
-            <p class="project-kind">Многостраничный корпоративный сайт</p>
+            <h3 id="ascw-title"><span class="num">01.</span> <span>NEXUS</span></h3>
           </header>
           <dl class="project-brief">
             <div>
@@ -69,15 +62,13 @@
             </div>
           </dl>
           <figure class="project-media project-media--ascw">
-            <img src="assets/ascw.png" width="1440" height="926" alt="Первый экран сайта архитектурной студии NEXUS" loading="lazy" decoding="async">
+            <img src="assets/ascw.webp" width="1440" height="926" alt="Первый экран сайта архитектурной студии NEXUS" loading="lazy" decoding="async">
           </figure>
-          <div class="project-action"><a class="project-link" href="https://kitteninbucket.github.io/nexus-site/index.html" aria-label="Смотреть проект «ASCW — ARCHITECTURAL STUDIO»"><span class="project-link__inner"><img class="project-arrow" src="assets/project-arrow.svg" width="143" height="163" alt=""><span>СМОТРЕТЬ ПРОЕКТ</span></span></a></div>
+          <div class="project-action"><a class="project-link" href="https://kitteninbucket.github.io/nexus-site/index.html" aria-label="Смотреть проект «NEXUS»"><span class="project-link__inner"><img class="project-arrow" src="assets/project-arrow.svg" width="143" height="163" alt=""><span>СМОТРЕТЬ ПРОЕКТ</span></span></a></div>
         </article>
             <article class="project project--web grid" id="aurora" aria-labelledby="aurora-title">
           <header class="project-title">
-            <p class="eyebrow">ВЕБ ДИЗАЙН — 02</p>
-            <h3 id="aurora-title">AURORA SOUND</h3>
-            <p class="project-kind">Промо-лендинг аудиотехники</p>
+            <h3 id="aurora-title"><span class="num">02.</span> <span>AURORA SOUND</span></h3>
           </header>
           <dl class="project-brief">
             <div>
@@ -90,15 +81,13 @@
             </div>
           </dl>
           <figure class="project-media project-media--aurora">
-            <img src="assets/aurora.png" width="1440" height="768" alt="Первый экран Aurora Sound с фотографией человека в наушниках" loading="lazy" decoding="async">
+            <img src="assets/aurora.webp" width="1440" height="768" alt="Первый экран Aurora Sound с фотографией человека в наушниках" loading="lazy" decoding="async">
           </figure>
           <div class="project-action"><a class="project-link" href="https://kitteninbucket.github.io/aurora-site" aria-label="Смотреть проект «AURORA SOUND»"><span class="project-link__inner"><img class="project-arrow" src="assets/project-arrow.svg" width="143" height="163" alt=""><span>СМОТРЕТЬ ПРОЕКТ</span></span></a></div>
         </article>
             <article class="project project--web grid" id="adamini" aria-labelledby="adamini-title">
           <header class="project-title">
-            <p class="eyebrow">ВЕБ ДИЗАЙН — 03</p>
-            <h3 id="adamini-title">ДОМ АДАМИНИ</h3>
-            <p class="project-kind">Интерактивный сайт об истории архитектуры</p>
+            <h3 id="adamini-title"><span class="num">03.</span> <span>ДОМ АДАМИНИ</span></h3>
           </header>
           <dl class="project-brief">
             <div>
@@ -111,15 +100,13 @@
             </div>
           </dl>
           <figure class="project-media project-media--adamini">
-            <img src="assets/adamini.png" width="1440" height="900" alt="Первый экран сайта с фотографией Дома Адамини" loading="lazy" decoding="async">
+            <img src="assets/adamini.webp" width="1440" height="900" alt="Первый экран сайта с фотографией Дома Адамини" loading="lazy" decoding="async">
           </figure>
           <div class="project-action"><a class="project-link" href="https://kitteninbucket.github.io/dom-adamini/#top" aria-label="Смотреть проект «ДОМ АДАМИНИ»"><span class="project-link__inner"><img class="project-arrow" src="assets/project-arrow.svg" width="143" height="163" alt=""><span>СМОТРЕТЬ ПРОЕКТ</span></span></a></div>
         </article>
             <article class="project project--web grid" id="tea" aria-labelledby="tea-title">
           <header class="project-title">
-            <p class="eyebrow">ВЕБ ДИЗАЙН — 04</p>
-            <h3 id="tea-title">ЧАЙНАЯ ЛАВКА</h3>
-            <p class="project-kind">Концепт интернет-магазина</p>
+            <h3 id="tea-title"><span class="num">04.</span> <span>ЧАЙНАЯ ЛАВКА</span></h3>
           </header>
           <dl class="project-brief">
             <div>
@@ -132,7 +119,7 @@
             </div>
           </dl>
           <figure class="project-media project-media--tea">
-            <img src="assets/tea.png" width="1440" height="888" alt="Макет главной страницы чайного магазина с фотографиями чая" loading="lazy" decoding="async">
+            <img src="assets/tea.webp" width="1440" height="888" alt="Макет главной страницы чайного магазина с фотографиями чая" loading="lazy" decoding="async">
           </figure>
           <div class="project-action"><a class="project-link" href="https://kitteninbucket.github.io/ackerman-tea/" aria-label="Смотреть проект «ЧАЙНАЯ ЛАВКА»"><span class="project-link__inner"><img class="project-arrow" src="assets/project-arrow.svg" width="143" height="163" alt=""><span>СМОТРЕТЬ ПРОЕКТ</span></span></a></div>
         </article>
@@ -140,19 +127,11 @@
         </section>
 
         <section class="portfolio-section" id="graphics" aria-labelledby="graphics-title">
-          <header class="section-head grid">
-          <p class="section-index">02` ДОПОЛНИТЕЛЬНЫЕ РАБОТЫ</p>
-          <div class="section-heading">
-            <h2 id="graphics-title">ГРАФИЧЕСКИЙ ДИЗАЙН</h2>
-            <p class="section-intro">Упаковка, постеры и графические композиции.</p>
-          </div>
-        </header>
+          <header class="section-head grid"><div class="section-heading"><h2 id="graphics-title">ГРАФИЧЕСКИЙ ДИЗАЙН</h2></div></header>
           <div class="project-list">
             <article class="project project--graphic grid" id="posters" aria-labelledby="posters-title">
           <header class="project-title">
-            <p class="eyebrow">ГРАФИЧЕСКИЙ ДИЗАЙН — 01</p>
-            <h3 id="posters-title">ПОСТЕРЫ К 9 МАЯ</h3>
-            <p class="project-kind">Серия графических работ</p>
+            <h3 id="posters-title"><span class="num">01.</span> <span>ПОСТЕРЫ К 9 МАЯ</span></h3>
           </header>
           <dl class="project-brief">
             <div>
@@ -167,10 +146,10 @@
           <figure class="project-media carousel" data-carousel data-label="ПОСТЕР" role="group" aria-roledescription="карусель" aria-label="Серия плакатов к 9 Мая">
             <div class="carousel__track">
               <div class="carousel__row">
-                <button class="carousel__item" type="button" aria-label="Открыть постер 1"><img src="assets/постер1.png" alt="Плакат к 9 Мая, вариант 1" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть постер 2"><img src="assets/постер2.png" alt="Плакат к 9 Мая, вариант 2" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть постер 3"><img src="assets/постер3.png" alt="Плакат к 9 Мая, вариант 3" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть постер 4"><img src="assets/постер4.png" alt="Плакат к 9 Мая, вариант 4" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть постер 1"><img src="assets/poster-1.webp" alt="Плакат к 9 Мая, вариант 1" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть постер 2"><img src="assets/poster-2.webp" alt="Плакат к 9 Мая, вариант 2" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть постер 3"><img src="assets/poster-3.webp" alt="Плакат к 9 Мая, вариант 3" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть постер 4"><img src="assets/poster-4.webp" alt="Плакат к 9 Мая, вариант 4" decoding="async" draggable="false"></button>
               </div>
             </div>
           </figure>
@@ -178,30 +157,31 @@
         </article>
             <article class="project project--graphic grid" id="perfume" aria-labelledby="perfume-title">
           <header class="project-title">
-            <p class="eyebrow">ГРАФИЧЕСКИЙ ДИЗАЙН — 02</p>
-            <h3 id="perfume-title">УПАКОВКА ПАРФЮМА</h3>
-            <p class="project-kind">Айдентика и упаковка</p>
+            <h3 id="perfume-title"><span class="num">02.</span> <span>ПРОДУКТОВЫЙ ДИЗАЙН</span></h3>
           </header>
           <dl class="project-brief">
             <div>
               <dt>ЗАДАЧА</dt>
-              <dd>Разработать оформление упаковки с фирменной палитрой и паттерном, сохранив акцент на логотипе.</dd>
+              <dd>Разработать оформление упаковки и других продуктов с фирменной палитрой и паттерном, сохранив целостность линейки бренда.</dd>
             </div>
             <div>
               <dt>МОЯ РАБОТА</dt>
-              <dd>Композиция, цвет, паттерн и мокапы.</dd>
+              <dd>Создание логотипа, цветовая палитра, флакон, дизайн чашки, оформление прайс-листа, создание плакатов, разработка паттерна.</dd>
             </div>
           </dl>
-          <figure class="project-media project-media--perfume">
-            <img src="assets/perfume.png" width="1536" height="1024" alt="Флакон и коробка парфюма с сине-белым паттерном" loading="lazy" decoding="async">
+          <figure class="project-media carousel" data-carousel data-label="ПЛАКАТ" role="group" aria-roledescription="карусель" aria-label="Плакаты бренда «Кейли»">
+            <div class="carousel__track">
+              <div class="carousel__row">
+                <button class="carousel__item" type="button" aria-label="Открыть плакат 1"><img src="assets/product-design.webp" alt="Плакат «Кейли. Новая коллекция» с макетами фирменного стиля" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть плакат 2"><img src="assets/keyli-info.webp" alt="Инфографический плакат «Кейли. Анатомия аромата»: флакон, конструкция упаковки и нанесение" decoding="async" draggable="false"></button>
+              </div>
+            </div>
           </figure>
-          <div class="project-action"><button class="strip-button strip-button--small" type="button" data-link-pending aria-haspopup="dialog" aria-label="Смотреть проект «УПАКОВКА ПАРФЮМА»" aria-describedby="perfume-title"><span>СМОТРЕТЬ ПРОЕКТ <span class="text-arrow" aria-hidden="true">↗</span></span></button></div>
+          <div class="project-action"><button class="strip-button strip-button--small" type="button" data-link-pending aria-haspopup="dialog" aria-label="Смотреть проект «ПРОДУКТОВЫЙ ДИЗАЙН»" aria-describedby="perfume-title"><span>СМОТРЕТЬ ПРОЕКТ <span class="text-arrow" aria-hidden="true">↗</span></span></button></div>
         </article>
             <article class="project project--graphic grid" id="postcards" aria-labelledby="postcards-title">
           <header class="project-title">
-            <p class="eyebrow">ГРАФИЧЕСКИЙ ДИЗАЙН — 03</p>
-            <h3 id="postcards-title">КОРПОРАТИВНЫЕ ОТКРЫТКИ</h3>
-            <p class="project-kind">Коллекция корпоративных открыток</p>
+            <h3 id="postcards-title"><span class="num">03.</span> <span>КОРПОРАТИВНЫЕ ОТКРЫТКИ</span></h3>
           </header>
           <dl class="project-brief">
             <div>
@@ -216,12 +196,12 @@
           <figure class="project-media carousel" data-carousel data-label="ОТКРЫТКА" role="group" aria-roledescription="карусель" aria-label="Коллекция корпоративных открыток">
             <div class="carousel__track">
               <div class="carousel__row">
-                <button class="carousel__item" type="button" aria-label="Открыть открытку 1"><img src="assets/Открытка1.png" alt="Корпоративная открытка 1" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть открытку 2"><img src="assets/Открытка2.png" alt="Корпоративная открытка 2" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть открытку 3"><img src="assets/Открытка3.png" alt="Корпоративная открытка 3" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть открытку 4"><img src="assets/Открытка4.png" alt="Корпоративная открытка 4" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть открытку 5"><img src="assets/Открытка5.png" alt="Корпоративная открытка 5" decoding="async" draggable="false"></button>
-                <button class="carousel__item" type="button" aria-label="Открыть открытку 6"><img src="assets/Открытка6.png" alt="Корпоративная открытка 6" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть открытку 1"><img src="assets/postcard-1.webp" alt="Корпоративная открытка 1" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть открытку 2"><img src="assets/postcard-2.webp" alt="Корпоративная открытка 2" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть открытку 3"><img src="assets/postcard-3.webp" alt="Корпоративная открытка 3" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть открытку 4"><img src="assets/postcard-4.webp" alt="Корпоративная открытка 4" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть открытку 5"><img src="assets/postcard-5.webp" alt="Корпоративная открытка 5" decoding="async" draggable="false"></button>
+                <button class="carousel__item" type="button" aria-label="Открыть открытку 6"><img src="assets/postcard-6.webp" alt="Корпоративная открытка 6" decoding="async" draggable="false"></button>
               </div>
             </div>
           </figure>
@@ -231,13 +211,7 @@
         </section>
 
         <section class="portfolio-section about" id="about" aria-labelledby="about-title">
-          <header class="section-head grid">
-          <p class="section-index">03` ПЕРСОНАЛЬНЫЕ ДАННЫЕ</p>
-          <div class="section-heading">
-            <h2 id="about-title">НЕМНОГО ОБО МНЕ</h2>
-            <p class="section-intro">Мой подход, образование и инструменты.</p>
-          </div>
-        </header>
+          <header class="section-head grid"><div class="section-heading"><h2 id="about-title">ОБО МНЕ</h2></div></header>
           <div class="about-grid grid">
             <div class="about-item">
               <p class="eyebrow">КТО Я</p>
@@ -263,7 +237,7 @@
   <footer class="contact" id="contacts" aria-labelledby="contacts-title">
     <div class="shell">
       <div class="grid contact-grid">
-        <p class="section-index">04` КОНТАКТЫ</p>
+        <p class="section-index">КОНТАКТЫ.</p>
         <div class="contact-content">
           <h2 id="contacts-title" lang="en">LET'S<br>CREATE.</h2>
           <p>Есть идея или проект? Давайте обсудим.</p>
@@ -292,7 +266,7 @@
 
   <dialog class="viewer" id="viewer" aria-label="Просмотр работы">
     <button class="viewer__btn viewer__close" type="button" data-viewer-close aria-label="Закрыть">✕</button>
-    <img class="viewer__img" alt="">
+    <div class="viewer__stage" tabindex="0" role="button" aria-pressed="false" aria-label="Увеличить или уменьшить изображение"><img class="viewer__img" alt=""></div>
     <div class="viewer__bar">
       <button class="viewer__btn" type="button" data-viewer-step="-1" aria-label="Предыдущая работа">←</button>
       <p class="viewer__caption" aria-live="polite"></p>
